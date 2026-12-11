@@ -45,7 +45,7 @@ title: "プロフィール"
 
 [researchmap](https://researchmap.jp/yuki-kitamura)
 
-## 海外論文誌（査読あり）
+### 海外論文誌（査読あり）
 
 1. <u>Yuki Kitamura</u>, Hiroyasu Ide, Hiroyuki Nagataki, Susumu Kanemune, Shizuka Shirai: "ProtoSim: Interactive Learning Environment for High School Students to Learn the TCP/IP Protocol Suite in Computer Science Education", IEEE Transactions on Learning Technologies, Vol. 19, pp. 598-608 (2026).
 
